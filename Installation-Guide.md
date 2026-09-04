@@ -49,3 +49,14 @@ python -u tests/tests.py
 ## From releases (Windows only)
 
 Download the Zip. Extract the Exe. The llvm/ folder has a binding for compiling .ll files without a llvm executor. 
+
+To know if the compiler has been sucessfully compiled, test if generated outputs match the expected ones. You should run these commands when you implement or change something before sending a PR.
+
+**With AutoPy**
+```bash
+autopy test
+```
+
+**Without AutoPy**
+```bash
+python -u tests/tests.py
