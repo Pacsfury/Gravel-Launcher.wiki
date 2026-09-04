@@ -1,5 +1,3 @@
-# Installation Guide
-
 ## Requisites
 * **C compiler**: For compiling the source
 * **Python**: For tests and LLVMlite bindings
